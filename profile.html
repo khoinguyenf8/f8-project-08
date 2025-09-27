@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Profile | Grocery Mart</title>
+        <!-- Favicon -->
+        <link rel="icon" type="image/png" href="./assets/favicon/favicon-96x96.png" sizes="96x96" />
+        <link rel="icon" type="image/svg+xml" href="./assets/favicon/favicon.svg" />
+        <link rel="shortcut icon" href="./assets/favicon/favicon.ico" />
+        <link rel="apple-touch-icon" sizes="180x180" href="./assets/favicon/apple-touch-icon.png" />
+        <link rel="manifest" href="./assets/favicon/site.webmanifest" />
+        <!-- Font -->
+        <link rel="stylesheet" href="./assets/fonts/stylesheet.css" />
+        <!-- Styles -->
+        <link rel="stylesheet" href="./assets/css/main.css" />
+        <!-- Js -->
+        <script src="./assets/js/scripts.js"></script>
+    </head>
+    <body>
+        <!-- Header -->
+        <header id="header" class="header"></header>
+        <script>
+            load("#header", "./template/header-logined.html");
+        </script>
+
+        <!-- Main -->
+        <main class="profile">
+            <div class="container">
+                <!-- Search-md -->
+                <div class="profile-container">
+                    <div class="search-bar d-none d-md-flex">
+                        <input type="text" name="" id="" class="search-bar__input" placeholder="Search for item" />
+                        <button class="search-bar__submit">
+                            <img src="./assets/icons/search.svg" alt="" class="search-bar__icon icon" />
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Profile -->
+                <div class="profile-container">
+                    <div class="row row-cols-md-1 gy-md-3">
+                        <!-- Left -->
+                        <div class="col-3 col-xl-4">
+                            <!-- User -->
+                            <aside class="profile__sidebar">
+                                <div class="profile-user">
+                                    <img src="./assets/img/avatar.jpg" alt="" class="profile-user__avatar" />
+                                    <h1 class="profile-user__name">Imran Khan</h1>
+                                    <p class="profile-user__desc">Registered: 17th May 2022</p>
+                                </div>
+
+                                <!-- Menu-1 -->
+                                <div class="profile-menu">
+                                    <h3 class="profile-menu__title">Manage Account</h3>
+                                    <ul class="profile-menu__list">
+                                        <li class="profile-menu__item">
+                                            <a href="./edit-personal-info.html" class="profile-menu__link">
+                                                <span class="profile-menu__icon">
+                                                    <img src="./assets/icons/user-icon.svg" alt="" class="icon-2" />
+                                                </span>
+                                                Personal info
+                                            </a>
+                                        </li>
+
+                                        <li class="profile-menu__item">
+                                            <a href="#!" class="profile-menu__link">
+                                                <span class="profile-menu__icon">
+                                                    <img src="./assets/icons/address-icon.svg" alt="" class="icon-2" />
+                                                </span>
+                                                Addresses
+                                            </a>
+                                        </li>
+
+                                        <li class="profile-menu__item">
+                                            <a href="#!" class="profile-menu__link">
+                                                <span class="profile-menu__icon">
+                                                    <img
+                                                        src="./assets/icons/communications.svg"
+                                                        alt=""
+                                                        class="icon-2"
+                                                    />
+                                                </span>
+                                                Communications & privacy
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <!-- Menu-2 -->
+                                <div class="profile-menu">
+                                    <h3 class="profile-menu__title">My items</h3>
+                                    <ul class="profile-menu__list">
+                                        <li class="profile-menu__item">
+                                            <a href="#!" class="profile-menu__link">
+                                                <span class="profile-menu__icon">
+                                                    <img src="./assets/icons/reorder.svg" alt="" class="icon-2" />
+                                                </span>
+                                                Reorder
+                                            </a>
+                                        </li>
+
+                                        <li class="profile-menu__item">
+                                            <a href="#!" class="profile-menu__link">
+                                                <span class="profile-menu__icon">
+                                                    <img src="./assets/icons/heart-2.svg" alt="" class="icon-2" />
+                                                </span>
+                                                Lists
+                                            </a>
+                                        </li>
+
+                                        <li class="profile-menu__item">
+                                            <a href="#!" class="profile-menu__link">
+                                                <span class="profile-menu__icon">
+                                                    <img src="./assets/icons/gift-box.svg" alt="" class="icon-2" />
+                                                </span>
+                                                Registries
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <!-- Menu-3 -->
+                                <div class="profile-menu">
+                                    <h3 class="profile-menu__title">Subscriptions & plans</h3>
+                                    <ul class="profile-menu__list">
+                                        <li class="profile-menu__item">
+                                            <a href="#!" class="profile-menu__link">
+                                                <span class="profile-menu__icon">
+                                                    <img src="./assets/icons/protect-icon.svg" alt="" class="icon-2" />
+                                                </span>
+                                                Protection plans
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <!-- Menu-4 -->
+                                <div class="profile-menu">
+                                    <h3 class="profile-menu__title">Customer Service</h3>
+                                    <ul class="profile-menu__list">
+                                        <li class="profile-menu__item">
+                                            <a href="#!" class="profile-menu__link">
+                                                <span class="profile-menu__icon">
+                                                    <img src="./assets/icons/info-square.svg" alt="" class="icon-2" />
+                                                </span>
+                                                Help
+                                            </a>
+                                        </li>
+
+                                        <li class="profile-menu__item">
+                                            <a href="#!" class="profile-menu__link">
+                                                <span class="profile-menu__icon">
+                                                    <img
+                                                        src="./assets/icons/dangerous-circle.svg"
+                                                        alt=""
+                                                        class="icon-2"
+                                                    />
+                                                </span>
+                                                Terms of Use
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </aside>
+                        </div>
+
+                        <!--Right  -->
+                        <div class="col-9 col-xl-8">
+                            <div class="cart-info">
+                                <div class="row gy-3">
+                                    <div class="col-12">
+                                        <h2 class="cart-info__heading payment-card__heading">My Wallet</h2>
+                                        <p class="cart-info__desc payment-card__desc">Payment methods</p>
+
+                                        <div class="row row-cols-3 row-cols-xl-2 row-cols-lg-1">
+                                            <!-- Cart-1 -->
+                                            <div class="col">
+                                                <article class="payment-card payment-card__left">
+                                                    <img
+                                                        src="./assets/img/featherCard-1.svg"
+                                                        alt=""
+                                                        class="payment-card__img"
+                                                    />
+                                                    <div class="payment-card__top">
+                                                        <img
+                                                            src="./assets/icons/featherCard.svg"
+                                                            alt=""
+                                                            class="payment-card__icon"
+                                                        />
+                                                        <span class="payment-card__type">FeatherCard</span>
+                                                    </div>
+                                                    <div class="payment-card__number">1234 4567 8901 2221</div>
+                                                    <div class="payment-card__bottom">
+                                                        <div>
+                                                            <p class="payment-card__label">Card Holder</p>
+                                                            <p class="payment-card__value">Imran Khan</p>
+                                                        </div>
+
+                                                        <div class="payment-card__expired">
+                                                            <p class="payment-card__label">Expired</p>
+                                                            <p class="payment-card__value">10/22</p>
+                                                        </div>
+                                                        <div class="payment-card__circle"></div>
+                                                    </div>
+                                                </article>
+                                            </div>
+
+                                            <!-- Cart-2 -->
+                                            <div class="col">
+                                                <article class="payment-card payment-card__right">
+                                                    <img
+                                                        src="./assets/img/featherCard-2.svg"
+                                                        alt=""
+                                                        class="payment-card__img"
+                                                    />
+                                                    <div class="payment-card__top">
+                                                        <img
+                                                            src="./assets/icons/feathreCard-2.svg"
+                                                            alt=""
+                                                            class="payment-card__icon"
+                                                        />
+                                                        <span class="payment-card__type">FeatherCard</span>
+                                                    </div>
+                                                    <div class="payment-card__number">1234 4567 8901 2221</div>
+                                                    <div class="payment-card__bottom">
+                                                        <div>
+                                                            <p class="payment-card__label">Card Holder</p>
+                                                            <p class="payment-card__value">Imran Khan</p>
+                                                        </div>
+
+                                                        <div class="payment-card__expired">
+                                                            <p class="payment-card__label">Expired</p>
+                                                            <p class="payment-card__value">11/22</p>
+                                                        </div>
+                                                        <div class="payment-card__circle"></div>
+                                                    </div>
+                                                </article>
+                                            </div>
+
+                                            <!-- Add new card -->
+                                            <div class="col">
+                                                <a href="./add-new-card.html" class="new-card">
+                                                    <img
+                                                        src="./assets/icons/plus.svg"
+                                                        alt=""
+                                                        class="new-card__icon icon-2"
+                                                    />
+                                                    <p class="new-card__text">Add New Card</p>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-12">
+                                        <h2 class="cart-info__heading payment-card__heading">Account info</h2>
+                                        <p class="cart-info__desc payment-card__desc">
+                                            Addresses, contact information and password
+                                        </p>
+
+                                        <div class="row row-cols-lg-1">
+                                            <div class="col-6">
+                                                <a href="./edit-personal-info.html">
+                                                    <article class="account-info">
+                                                        <div class="account-info__icon-wrap">
+                                                            <img
+                                                                src="./assets/icons/communications.svg"
+                                                                alt=""
+                                                                class="account-info__icon icon-2"
+                                                            />
+                                                        </div>
+
+                                                        <div class="account-info__wrap">
+                                                            <h3 class="account-info__title">Email Address</h3>
+                                                            <p class="account-info__desc">tarek97.ta@gmail.com</p>
+                                                        </div>
+                                                    </article>
+                                                </a>
+                                            </div>
+
+                                            <div class="col-6">
+                                                <a href="./edit-personal-info.html">
+                                                    <article class="account-info">
+                                                        <div class="account-info__icon-wrap">
+                                                            <img
+                                                                src="./assets/icons/phone-icon.svg"
+                                                                alt=""
+                                                                class="account-info__icon icon-2"
+                                                            />
+                                                        </div>
+
+                                                        <div class="account-info__wrap">
+                                                            <h3 class="account-info__title">Phone number</h3>
+                                                            <p class="account-info__desc">+000 11122 2345 657</p>
+                                                        </div>
+                                                    </article>
+                                                </a>
+                                            </div>
+
+                                            <div class="col-6">
+                                                <a href="./edit-personal-info.html">
+                                                    <article class="account-info">
+                                                        <div class="account-info__icon-wrap">
+                                                            <img
+                                                                src="./assets/icons/address-icon.svg"
+                                                                alt=""
+                                                                class="account-info__icon icon-2"
+                                                            />
+                                                        </div>
+
+                                                        <div class="account-info__wrap">
+                                                            <h3 class="account-info__title">Add an address</h3>
+                                                            <p class="account-info__desc">
+                                                                Bangladesh Embassy, Washington, DC 20008
+                                                            </p>
+                                                        </div>
+                                                    </article>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-12">
+                                        <h2 class="cart-info__heading payment-card__heading">Lists</h2>
+                                        <p class="cart-info__desc payment-card__desc">2 items - Primary</p>
+
+                                        <article class="favourite-item">
+                                            <img
+                                                src="./assets/img/product-1.png"
+                                                alt=""
+                                                class="favourite-item__thumb"
+                                            />
+                                            <div>
+                                                <h3 class="favourite-item__title">
+                                                    Coffee Beans - Espresso Arabica and Robusta Beans
+                                                </h3>
+                                                <div class="favourite-item__content">
+                                                    <span class="favourite-item__price">$47.00</span>
+                                                    <button class="btn btn--primary btn--rounded favourite-item__btn">
+                                                        Add to cart
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </article>
+
+                                        <div>
+                                            <div class="favourite-item__separate"></div>
+                                        </div>
+
+                                        <article class="favourite-item">
+                                            <img
+                                                src="./assets/img/product-2.png"
+                                                alt=""
+                                                class="favourite-item__thumb"
+                                            />
+                                            <div>
+                                                <h3 class="favourite-item__title">
+                                                    Lavazza Coffee Blends - Try the Italian Espresso
+                                                </h3>
+                                                <div class="favourite-item__content">
+                                                    <span class="favourite-item__price">$53.00</span>
+                                                    <button class="btn btn--primary btn--rounded favourite-item__btn">
+                                                        Add to cart
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </article>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer id="footer" class="footer"></footer>
+        <script>
+            load("#footer", "./template/footer.html");
+        </script>
+
+        <!-- Dialog/Modal -->
+        <div id="dialog" class="dialog hide">
+            <div class="dialog__content">
+                <div class="dialog__text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt, minus.</div>
+                <div class="dialog__bottom">
+                    <button class="btn btn--small btn--text dialog__btn js-toggle" toggle-target="#dialog">
+                        Cancel
+                    </button>
+                    <button
+                        class="btn btn--small btn--primary dialog__btn btn--no-margin js-toggle"
+                        toggle-target="#dialog"
+                    >
+                        Confirm
+                    </button>
+                </div>
+            </div>
+            <div class="dialog__overlay js-toggle" toggle-target="#dialog"></div>
+        </div>
+    </body>
+</html>

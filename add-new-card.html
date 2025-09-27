@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Add New Card | Grocery Mart</title>
+        <!-- Favicon -->
+        <link rel="icon" type="image/png" href="./assets/favicon/favicon-96x96.png" sizes="96x96" />
+        <link rel="icon" type="image/svg+xml" href="./assets/favicon/favicon.svg" />
+        <link rel="shortcut icon" href="./assets/favicon/favicon.ico" />
+        <link rel="apple-touch-icon" sizes="180x180" href="./assets/favicon/apple-touch-icon.png" />
+        <link rel="manifest" href="./assets/favicon/site.webmanifest" />
+        <!-- Font -->
+        <link rel="stylesheet" href="./assets/fonts/stylesheet.css" />
+        <!-- Styles -->
+        <link rel="stylesheet" href="./assets/css/main.css" />
+        <!-- Js -->
+        <script src="./assets/js/scripts.js"></script>
+    </head>
+    <body>
+        <!-- Header -->
+        <header id="header" class="header"></header>
+        <script>
+            load("#header", "./template/header-logined.html");
+        </script>
+
+        <!-- Main -->
+        <main class="profile">
+            <div class="container">
+                <!-- Search-md -->
+                <div class="profile-container">
+                    <div class="search-bar d-none d-md-flex">
+                        <input type="text" name="" id="" class="search-bar__input" placeholder="Search for item" />
+                        <button class="search-bar__submit">
+                            <img src="./assets/icons/search.svg" alt="" class="search-bar__icon icon" />
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Profile -->
+                <div class="profile-container">
+                    <div class="row row-cols-md-1 gy-md-3">
+                        <!-- Left -->
+                        <div class="col-4 d-lg-none">
+                            <!-- User -->
+                            <aside class="profile__sidebar">
+                                <div class="profile-user">
+                                    <img src="./assets/img/avatar.jpg" alt="" class="profile-user__avatar" />
+                                    <h1 class="profile-user__name">Imran Khan</h1>
+                                    <p class="profile-user__desc">Registered: 17th May 2022</p>
+                                </div>
+
+                                <!-- Menu-1 -->
+                                <div class="profile-menu">
+                                    <h3 class="profile-menu__title">Manage Account</h3>
+                                    <ul class="profile-menu__list">
+                                        <li class="profile-menu__item">
+                                            <a href="./edit-personal-info.html" class="profile-menu__link">
+                                                <span class="profile-menu__icon">
+                                                    <img src="./assets/icons/user-icon.svg" alt="" class="icon-2" />
+                                                </span>
+                                                Personal info
+                                            </a>
+                                        </li>
+
+                                        <li class="profile-menu__item">
+                                            <a href="#!" class="profile-menu__link">
+                                                <span class="profile-menu__icon">
+                                                    <img src="./assets/icons/address-icon.svg" alt="" class="icon-2" />
+                                                </span>
+                                                Addresses
+                                            </a>
+                                        </li>
+
+                                        <li class="profile-menu__item">
+                                            <a href="#!" class="profile-menu__link">
+                                                <span class="profile-menu__icon">
+                                                    <img
+                                                        src="./assets/icons/communications.svg"
+                                                        alt=""
+                                                        class="icon-2"
+                                                    />
+                                                </span>
+                                                Communications & privacy
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <!-- Menu-2 -->
+                                <div class="profile-menu">
+                                    <h3 class="profile-menu__title">My items</h3>
+                                    <ul class="profile-menu__list">
+                                        <li class="profile-menu__item">
+                                            <a href="#!" class="profile-menu__link">
+                                                <span class="profile-menu__icon">
+                                                    <img src="./assets/icons/reorder.svg" alt="" class="icon-2" />
+                                                </span>
+                                                Reorder
+                                            </a>
+                                        </li>
+
+                                        <li class="profile-menu__item">
+                                            <a href="#!" class="profile-menu__link">
+                                                <span class="profile-menu__icon">
+                                                    <img src="./assets/icons/heart-2.svg" alt="" class="icon-2" />
+                                                </span>
+                                                Lists
+                                            </a>
+                                        </li>
+
+                                        <li class="profile-menu__item">
+                                            <a href="#!" class="profile-menu__link">
+                                                <span class="profile-menu__icon">
+                                                    <img src="./assets/icons/gift-box.svg" alt="" class="icon-2" />
+                                                </span>
+                                                Registries
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <!-- Menu-3 -->
+                                <div class="profile-menu">
+                                    <h3 class="profile-menu__title">Subscriptions & plans</h3>
+                                    <ul class="profile-menu__list">
+                                        <li class="profile-menu__item">
+                                            <a href="#!" class="profile-menu__link">
+                                                <span class="profile-menu__icon">
+                                                    <img src="./assets/icons/protect-icon.svg" alt="" class="icon-2" />
+                                                </span>
+                                                Protection plans
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <!-- Menu-4 -->
+                                <div class="profile-menu">
+                                    <h3 class="profile-menu__title">Customer Service</h3>
+                                    <ul class="profile-menu__list">
+                                        <li class="profile-menu__item">
+                                            <a href="#!" class="profile-menu__link">
+                                                <span class="profile-menu__icon">
+                                                    <img src="./assets/icons/info-square.svg" alt="" class="icon-2" />
+                                                </span>
+                                                Help
+                                            </a>
+                                        </li>
+
+                                        <li class="profile-menu__item">
+                                            <a href="#!" class="profile-menu__link">
+                                                <span class="profile-menu__icon">
+                                                    <img
+                                                        src="./assets/icons/dangerous-circle.svg"
+                                                        alt=""
+                                                        class="icon-2"
+                                                    />
+                                                </span>
+                                                Terms of Use
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </aside>
+                        </div>
+
+                        <!--Right  -->
+                        <div class="col-8 col-lg-12">
+                            <div class="cart-info">
+                                <div class="row gy-3">
+                                    <div class="col-12">
+                                        <a
+                                            href="./profile.html"
+                                            class="cart-info__heading payment-card__heading form-card__heading"
+                                        >
+                                            <img
+                                                src="./assets/icons/arrow-down-2.svg"
+                                                alt=""
+                                                class="icon-2 form-card__icon"
+                                            />
+                                            Add credit or debit card
+                                        </a>
+
+                                        <form action="" class="form form-card">
+                                            <!-- Row-1 -->
+                                            <div class="form__row">
+                                                <div class="form__group form-card__group">
+                                                    <label for="first-name" class="form__label form-card__label"
+                                                        >First Name</label
+                                                    >
+                                                    <div class="form__text-input">
+                                                        <input
+                                                            type="text"
+                                                            name="first-name"
+                                                            id="first-name"
+                                                            class="form__input"
+                                                            placeholder="Imran"
+                                                            required
+                                                            autofocus
+                                                        />
+                                                    </div>
+                                                </div>
+
+                                                <div class="form__group form-card__group">
+                                                    <label for="last-name" class="form__label form-card__label"
+                                                        >Last Name</label
+                                                    >
+                                                    <div class="form__text-input">
+                                                        <input
+                                                            type="text"
+                                                            name="last-name"
+                                                            id="last-name"
+                                                            class="form__input"
+                                                            placeholder="Khan"
+                                                            required
+                                                        />
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- Row-2 -->
+                                            <div class="form__row">
+                                                <div class="form__group form-card__group">
+                                                    <label for="card Information" class="form__label form-card__label"
+                                                        >Card Information</label
+                                                    >
+                                                    <div class="form__text-input">
+                                                        <input
+                                                            type="text"
+                                                            name="card Information"
+                                                            id="card Information"
+                                                            class="form__input"
+                                                            placeholder="Card Number"
+                                                            required
+                                                        />
+                                                    </div>
+                                                </div>
+
+                                                <div class="form__group form-card__group">
+                                                    <label for="expiration-date" class="form__label form-card__label"
+                                                        >Expiration Date</label
+                                                    >
+                                                    <div class="form__text-input">
+                                                        <input
+                                                            type="text"
+                                                            name="expiration-date"
+                                                            id="expiration-date"
+                                                            class="form__input"
+                                                            placeholder="MM/YY"
+                                                            required
+                                                        />
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- Row-3 -->
+                                            <div class="form__row">
+                                                <div class="form__group form-card__group">
+                                                    <label for="CVV" class="form__label form-card__label">CVV</label>
+                                                    <div class="form__text-input">
+                                                        <input
+                                                            type="text"
+                                                            name="CVV"
+                                                            id="CVV"
+                                                            class="form__input"
+                                                            placeholder="123"
+                                                            required
+                                                        />
+                                                    </div>
+                                                </div>
+
+                                                <div class="form__group form-card__group">
+                                                    <label for="phone-number" class="form__label form-card__label"
+                                                        >Phone Number</label
+                                                    >
+                                                    <div class="form__text-input">
+                                                        <input
+                                                            type="text"
+                                                            name="phone-number"
+                                                            id="phone-number"
+                                                            class="form__input"
+                                                            placeholder="0123456789"
+                                                            required
+                                                        />
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="form__group form-card__group">
+                                                <label for="" class="form__label form-card__label-checkbox"
+                                                    >Card Preferences
+                                                </label>
+                                                <label class="form__checkbox">
+                                                    <input
+                                                        type="checkbox"
+                                                        name=""
+                                                        id=""
+                                                        class="form__checkbox-input d-none"
+                                                    />
+                                                    <span class="form__checkbox-label">Set as default card</span>
+                                                </label>
+                                            </div>
+
+                                            <div class="form-card__bottom">
+                                                <div class="form-card__row">
+                                                    <button class="btn btn--text">Cancel</button>
+                                                    <button class="btn btn--primary btn--rounded form-card__btn">
+                                                        Save Card
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer id="footer" class="footer"></footer>
+        <script>
+            load("#footer", "./template/footer.html");
+        </script>
+
+        <!-- Dialog/Modal -->
+        <div id="dialog" class="dialog hide">
+            <div class="dialog__content">
+                <div class="dialog__text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt, minus.</div>
+                <div class="dialog__bottom">
+                    <button class="btn btn--small btn--text dialog__btn js-toggle" toggle-target="#dialog">
+                        Cancel
+                    </button>
+                    <button
+                        class="btn btn--small btn--primary dialog__btn btn--no-margin js-toggle"
+                        toggle-target="#dialog"
+                    >
+                        Confirm
+                    </button>
+                </div>
+            </div>
+            <div class="dialog__overlay js-toggle" toggle-target="#dialog"></div>
+        </div>
+    </body>
+</html>

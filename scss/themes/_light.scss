@@ -1,0 +1,265 @@
+// html ow day la the html de lam giao dien sang toi , class html them vao the html
+@use "../abstracts";
+html {
+    // Icon
+    
+    // Input-webkit
+    --input-fill-color:#fff;
+    // Logo
+    --logo-color:#1A162E;
+    // 
+    --text-color:#1A162E;
+
+    --text-color-2:#1A162E;
+
+    --text-color-3:#1A162E;
+
+    --bg-color:#fff;
+
+    --bg-color-2:#F6F6F6;
+
+    --bg-color-3:#fff;
+
+    --icon-color: brightness(0) saturate(100%) invert(8%) sepia(35%) saturate(1131%) hue-rotate(210deg) brightness(93%) contrast(96%);
+
+    --icon-color-2: brightness(0) saturate(100%) invert(5%) sepia(19%) saturate(5387%) hue-rotate(231deg) brightness(102%) contrast(92%);
+
+    --header--bg-color:#eee;
+
+    --header-bg-color-mobile:#fff;
+
+    --header-shadow-color:rgba(237, 237, 246, 0.20);
+    
+    --body-bg-color:#f6f6f6;
+
+    --header--bg-color-mobile:#fff;
+
+    --action-group-bg-color:#fff;
+
+    --action-box-shadow:rgba(237, 237, 246, 0.20);
+
+    --action-avatar-shadow:rgba(0, 0, 0, 0.08);
+
+    --action-separate:#EDEDF6;
+    // Dropdown
+    --dropdown-bg-color:#fff;
+
+    --dropdown-shadow-color:rgba(200, 200, 200, 0.40);
+
+    --dropdown-arrow-color:#fff;
+
+    --top-menu-main-border-right-color:#D2D1D6;
+
+    --text-menu-color:#1A162E;
+
+    --text-color-nav-btn-title-quantity:#1A162E;
+
+    --cart-preview-shadow-color:rgba(200, 200, 200, 0.40);
+
+    --cart-preview-color:#1A162E;
+
+    --action-border-top-color:#D2D1D6;
+
+    // Sidebar Tablet/Mobile
+    --sidebar-bg-color:#fff;
+
+    --text-color-sidebar:#1A162E;
+
+    --shadow-sidebar:rgba(200, 200, 200, 0.40);
+
+    --icon-color-sidebar: brightness(0) saturate(100%) invert(10%) sepia(42%) saturate(702%) hue-rotate(210deg) brightness(94%) contrast(101%);
+
+    // Browse
+    --browse-text-color:#1A162E;
+
+    --browse-bg-color:#eee;
+
+    --browse-cate-thumb-bg-color:#fff;
+
+    --browse-title-desc-color:#000;
+
+    --browse-cate-bg-color:#fff;
+
+    // Buttons
+    --filter-btn-color:#6C6C72;
+
+    --filter-btn-bg-color:#fff;
+
+    --like-btn-bg-color:#fff;
+
+    --btn--text:#1A162E;
+
+    --btn-outline:#D2D1D6;
+
+    // Product-card
+    --product-card-bg-color:#fff;
+
+    --product-card-shadow-color:rgba(237, 237, 246, 0.20);
+
+    --product-card-title-color:#1A162E;
+
+    --product-card-brand-color:#9E9DA8;
+
+    // Like-btn 
+    --like-btn-shadow-color:rgba(124, 124, 124, 0.20);
+
+    // Filter
+    --filter-bg-color:#fff;
+
+    --filter-shadow:rgba(200, 200, 200, 0.40);
+
+    --form-heading:#1A162E;
+
+    --filter-form-text-input:#1A162E;
+
+    --filter-form-input-bg-color:#fff;
+
+    --form-border-input:#D2D1D6;
+
+    --filter-separate:#eee;
+
+    --form-select-color:#1A162E;
+
+    --form-tag-bg-color:#F8F8FB;
+
+    --form-tag-color:#9E9DA8;
+
+    --filter-placeholder-color:#9E9DA8;
+
+    --filter-arrow-up: brightness(0) saturate(100%) invert(100%) sepia(100%) saturate(19%) hue-rotate(284deg) brightness(104%) contrast(106%);
+
+    --filter-footer-bg-color:#fff;
+
+    --form-select-dialog-bg-color:#fff;
+
+    --form-select-dialog-shadow-color:rgba(200, 200, 200, 0.40);
+
+    --form-option-city-hover-bg-color:#ccc;
+
+    // Footer
+    // --footer-bg-color:#F6F6F6;
+    --footer-bg-color:#eee;
+
+    --footer-text-color:#1A162E;
+
+    --footer-link-color:#6A6E78;
+
+    --footer-input-bg-color:#fff;
+
+    --footer-input-border-color:#fff;
+
+    // Auth
+    --auth-intro-text-color:#1A162E;
+
+    --auth-bg-color:#fff;
+
+    --auth-desc-color:#9E9DA8;
+
+    --auth-border-input:#D2D1D6;
+
+    --auth-input-placeholder:#D2D1D6;
+
+    --auth-checkbox-color:#9E9DA8;
+
+    --auth-sign-in-email-color:#1A162E;
+
+    --auth-icon-color: brightness(0) saturate(100%) invert(10%) sepia(20%) saturate(1402%) hue-rotate(210deg) brightness(91%) contrast(101%);
+
+    @include abstracts.screen(md) {
+        --auth-intro-bg:#fff;
+    }
+
+    // Product
+    --product-bg-color:#fff;
+
+    --product-info-bg-color:#F6F6F6;
+
+    --product-card-border-color: #B9BABE;
+
+    --product-price-color:#000;
+
+    --product-tax-bg-color:linear-gradient(0deg, rgba(255, 255, 255, 0.80) 0%, rgba(255, 255, 255, 0.80) 100%), #67B044;
+
+    --product-tag-bg-color:#EDEDF6;
+
+    --product-container-md-bg-color:#fff;
+
+    --product-container-md-shadow-color:rgba(237, 237, 246, 0.20);
+
+    --product-info-md-bg-color:#fff;
+
+    --product-md-bg-color:#FAFAFD;
+
+    // Breadcrumbs
+    --breadcrumbs-bg-color:#F6F6F6;
+
+    @include abstracts.screen(md) {
+        --breadcrumbs-bg-color:#fff;
+    }
+
+    --breadcrumbs-shadow-color:rgba(237, 237, 246, 0.20);
+
+    --breadcrumbs-color:#9E9DA8;
+
+    // Search-bar
+    --search-bar-place-holder:#9E9DA8;
+
+    // Review-card
+    --review-card-bg-color:#FAFAFD;
+    @include abstracts.screen(md) {
+        --review-card-bg-color:#fff;
+    }
+
+
+    --review-card-hover-bg-color:#d7d7db;
+
+    // Checkout
+    --cart-info-shadow:rgba(237, 237, 246, 0.20);
+
+    --cart-item-input-border:#D2D1D6;
+
+    --cart-item-separate:#D2D1D6;
+
+    --cart-info-separate:#D2D1D6;
+
+    // Gift-item
+    --gift-item-bg-color:linear-gradient(0deg, rgba(255, 255, 255, 0.90) 0%, rgba(255, 255, 255, 0.90) 100%), #7644E1;
+
+    --gift-icon-wrap:rgba(237, 237, 246, 0.20);
+
+    // Dialog
+    --dialog-bg-color:#fff;
+
+    --dialog-shadow-color:rgba(237, 237, 246, 0.20);
+
+    // Payment
+    --payment-bg-color:#F6F6F6;
+
+    --payment-desc-color: #1A162E;
+
+    --payment-desc-color-2: #9E9DA8;
+
+    // Profile
+    --profile-shadow-color:rgba(237, 237, 246, 0.20);
+
+    --profile-user-border:rgba(255, 255, 255, 0.20);
+
+    --profile-user-shadow-color:rgba(0, 0, 0, 0.08);
+
+    // Hover
+    --hover-blue:#0071DC;
+
+    --hover-icon-blue:brightness(0) saturate(100%) invert(23%) sepia(28%) saturate(6169%) hue-rotate(196deg) brightness(116%) contrast(101%);
+
+    // Profile
+    --new-card-text-color:#D2D1D6;
+
+    --new-card-border-color:#D2D1D6;
+
+    --account-info-bg-color:#F6F6F6;
+
+    --favourite-item-separate-color:#D2D1D6;
+
+    --favourite-item-bg-color:#F6F6F6;
+    
+}

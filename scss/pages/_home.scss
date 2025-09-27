@@ -1,0 +1,68 @@
+@use "../abstracts";
+.home {
+    &__container {
+        margin-top:40px;
+    }
+
+    @include abstracts.screen(md) {
+        margin-top:30px;
+    }
+
+    &__heading {
+        color: var(--browse-text-color);
+        font-size: 2.4rem;
+        font-weight: 700;
+        line-height: 141.667%; /* 141.667% */
+        margin-bottom: 20px;
+        white-space: nowrap;
+
+        @include abstracts.clamp-lines(1) ;
+
+        @include abstracts.screen(sm) {
+            font-size: 2.2rem;
+        }
+    }
+
+    &__cate {
+        --grid-gutter-x:51px;
+
+        @include abstracts.screen(md) {
+            --grid-gutter-x:25px;
+            row-gap: 20px;
+        }
+
+    }
+
+    &__row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        margin-bottom: 20px;
+
+        &--heading {
+            margin-bottom: 0px;
+        }
+    }
+
+    &__dots {
+        padding:50px 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        column-gap: 15px;
+    }
+
+    &__dot {
+        width:8px;
+        height:8px;
+        flex-shrink: 0;
+        border-radius: 50%;
+        background: #171C28;
+        cursor: pointer;
+
+        &:first-child {
+            background:orange;
+        }
+    }
+}

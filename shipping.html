@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Shipping | Grocery Mart</title>
+        <!-- Favicon -->
+        <link rel="icon" type="image/png" href="./assets/favicon/favicon-96x96.png" sizes="96x96" />
+        <link rel="icon" type="image/svg+xml" href="./assets/favicon/favicon.svg" />
+        <link rel="shortcut icon" href="./assets/favicon/favicon.ico" />
+        <link rel="apple-touch-icon" sizes="180x180" href="./assets/favicon/apple-touch-icon.png" />
+        <link rel="manifest" href="./assets/favicon/site.webmanifest" />
+        <!-- Font -->
+        <link rel="stylesheet" href="./assets/fonts/stylesheet.css" />
+        <!-- Styles -->
+        <link rel="stylesheet" href="./assets/css/main.css" />
+        <!-- Js -->
+        <script src="./assets/js/scripts.js"></script>
+    </head>
+    <body>
+        <!-- Header -->
+        <header id="header" class="header"></header>
+        <script>
+            load("#header", "./template/header-logined.html");
+        </script>
+
+        <!-- Main -->
+        <main class="checkout-page">
+            <div class="container">
+                <!-- Search-md -->
+                <div class="checkout-container">
+                    <div class="search-bar d-none d-md-flex">
+                        <input type="text" name="" id="" class="search-bar__input" placeholder="Search for item" />
+                        <button class="search-bar__submit">
+                            <img src="./assets/icons/search.svg" alt="" class="search-bar__icon icon" />
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Breadcrumbs -->
+                <div class="checkout-container">
+                    <ul class="breadcrumbs checkout-page__brc">
+                        <li class="breadcrumbs__item">
+                            <a href="./" class="breadcrumbs__link"
+                                >Home
+                                <img src="./assets/icons/breadcrumbs__icon.svg" alt="" class="breadcrumbs__icon" />
+                            </a>
+                        </li>
+                        <li class="breadcrumbs__item">
+                            <a href="./checkout.html" class="breadcrumbs__link"
+                                >Checkout
+                                <img src="./assets/icons/breadcrumbs__icon.svg" alt="" class="breadcrumbs__icon" />
+                            </a>
+                        </li>
+
+                        <li class="breadcrumbs__item">
+                            <a href="#!" class="breadcrumbs__link breadcrumbs__link--current">Shopping </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Checkout -->
+                <div class="checkout-container">
+                    <div class="row gy-xl-3 checkout-container__inner">
+                        <div class="col-8 col-xl-12">
+                            <div class="cart-info">
+                                <h1 class="cart-info__heading">1. Shipping, arrives between Mon, May 16—Tue, May 24</h1>
+                                <div class="cart-info__separate"></div>
+
+                                <!-- Checkout address -->
+                                <div class="user-address">
+                                    <div class="user-address__top">
+                                        <div class="">
+                                            <h2 class="user-address__title">Shipping address</h2>
+                                            <p class="user-address__desc">Where should we deliver your order?</p>
+                                        </div>
+                                        <button
+                                            class="btn btn--primary btn--rounded user-address__btn js-toggle"
+                                            toggle-target="#dialog-new-a-address"
+                                        >
+                                            <img src="./assets/icons/plus.svg" alt="" class="user-address__icon" />
+                                            Add a new address
+                                        </button>
+                                    </div>
+                                    <div class="user-address__list">
+                                        <!-- Message -->
+                                        <p class="user-address__message d-none">
+                                            Not address yet.
+                                            <a class="user-address__link" href="#!"> Add a new address</a>
+                                        </p>
+
+                                        <article class="address-card">
+                                            <div class="address-card__left">
+                                                <div class="address-card__choose">
+                                                    <label class="address-card__checkbox">
+                                                        <input
+                                                            type="radio"
+                                                            name="shipping-address"
+                                                            id=""
+                                                            checked
+                                                            class="address-card__checkbox-input"
+                                                        />
+                                                    </label>
+                                                </div>
+                                                <div class="address-card__info">
+                                                    <h3 class="address-card__title">Imran Khan</h3>
+                                                    <p class="address-card__desc">
+                                                        Museum of Rajas, Sylhet Sadar, Sylhet 3100.
+                                                    </p>
+                                                    <ul class="address-card__list">
+                                                        <li>Shipping</li>
+                                                        <li>Delivery from store</li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                            <div class="address-card__right">
+                                                <div class="address-card__ctrl">
+                                                    <button
+                                                        class="address-card__edit-btn js-toggle"
+                                                        toggle-target="#dialog-edit-a-address"
+                                                    >
+                                                        <img class="icon-2" src="./assets/icons/edit.svg" alt="" />
+                                                        Edit
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </article>
+
+                                        <article class="address-card">
+                                            <div class="address-card__left">
+                                                <div class="address-card__choose">
+                                                    <label class="address-card__checkbox">
+                                                        <input
+                                                            type="radio"
+                                                            name="shipping-address"
+                                                            id=""
+                                                            class="address-card__checkbox-input"
+                                                        />
+                                                    </label>
+                                                </div>
+                                                <div class="address-card__info">
+                                                    <h3 class="address-card__title">Imran Khan</h3>
+                                                    <p class="address-card__desc">
+                                                        Al Hamra City (10th Floor), Hazrat Shahjalal Road, Sylhet,
+                                                        Sylhet, Bangladesh
+                                                    </p>
+                                                    <ul class="address-card__list">
+                                                        <li>Shipping</li>
+                                                        <li>Delivery from store</li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                            <div class="address-card__right">
+                                                <div class="address-card__ctrl">
+                                                    <button
+                                                        class="address-card__edit-btn js-toggle"
+                                                        toggle-target="#dialog-edit-a-address"
+                                                    >
+                                                        <img class="icon-2" src="./assets/icons/edit.svg" alt="" />
+                                                        Edit
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </article>
+                                    </div>
+                                </div>
+                                <div class="cart-info__separate"></div>
+                                <h2 class="cart-info__sub-heading">Items details</h2>
+                                <div class="cart-info__list">
+                                    <!-- Cart item 1 -->
+                                    <article class="cart-item">
+                                        <a href="./product-detail.html">
+                                            <img src="./assets/img/product-1.png" alt="" class="cart-item__thumb" />
+                                        </a>
+                                        <div class="cart-item__content">
+                                            <!-- Left -->
+                                            <div class="cart-item__left">
+                                                <h3 class="cart-item__title">
+                                                    <a href="./product-detail.html">
+                                                        Coffee Beans - Espresso Arabica and Robusta Beans
+                                                    </a>
+                                                </h3>
+
+                                                <p class="cart-item__price-wrap">
+                                                    $47.00 |
+                                                    <span class="cart-item__status">In Stock</span>
+                                                </p>
+
+                                                <div class="cart-item__ctrl">
+                                                    <div class="cart-item__input">
+                                                        LavAzza
+                                                        <img
+                                                            class="icon-2"
+                                                            src="./assets/icons/arrow-down-2.svg"
+                                                            alt=""
+                                                        />
+                                                    </div>
+
+                                                    <div class="cart-item__input">
+                                                        <button class="cart-item__input-btn">
+                                                            <img class="icon-2" src="./assets/icons/minus.svg" alt="" />
+                                                        </button>
+                                                        <span>1</span>
+                                                        <button class="cart-item__input-btn">
+                                                            <img class="icon-2" src="./assets/icons/minus.svg" alt="" />
+                                                        </button>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- Right -->
+                                            <div class="cart-item__right">
+                                                <p class="cart-item__total-price">$47.00</p>
+                                                <div class="cart-item__ctrl cart-item__ctrl--right">
+                                                    <button class="cart-item__ctrl-btn">
+                                                        <img src="./assets/icons/heart-2.svg" alt="" />
+                                                        Save
+                                                    </button>
+
+                                                    <button
+                                                        class="cart-item__ctrl-btn js-toggle"
+                                                        toggle-target="#dialog"
+                                                    >
+                                                        <img src="./assets/icons/trash.svg" alt="" />
+                                                        Delete
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </article>
+
+                                    <!-- Cart item 2 -->
+                                    <article class="cart-item">
+                                        <a href="./product-detail.html">
+                                            <img src="./assets/img/product-2.png" alt="" class="cart-item__thumb" />
+                                        </a>
+                                        <div class="cart-item__content">
+                                            <div class="cart-item__left">
+                                                <h3 class="cart-item__title">
+                                                    <a href="./product-detail.html"
+                                                        >Lavazza Coffee Blends - Try the Italian Espresso</a
+                                                    >
+                                                </h3>
+
+                                                <p class="cart-item__price-wrap">
+                                                    $53.00 |
+                                                    <span class="cart-item__status">In Stock</span>
+                                                </p>
+
+                                                <div class="cart-item__ctrl">
+                                                    <div class="cart-item__input">
+                                                        LavAzza
+                                                        <img src="./assets/icons/arrow-down-2.svg" alt="" />
+                                                    </div>
+                                                    <div class="cart-item__input">
+                                                        <button class="cart-item__input-btn">
+                                                            <img class="icon-2" src="./assets/icons/minus.svg" alt="" />
+                                                        </button>
+                                                        <span>2</span>
+                                                        <button class="cart-item__input-btn">
+                                                            <img class="icon-2" src="./assets/icons/minus.svg" alt="" />
+                                                        </button>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- Right -->
+                                            <div class="cart-item__right">
+                                                <p class="cart-item__total-price">$106.00</p>
+                                                <div class="cart-item__ctrl cart-item__ctrl--right">
+                                                    <button class="cart-item__ctrl-btn">
+                                                        <img src="./assets/icons/heart-2.svg" alt="" />
+                                                        Save
+                                                    </button>
+
+                                                    <button
+                                                        class="cart-item__ctrl-btn js-toggle"
+                                                        toggle-target="#dialog"
+                                                    >
+                                                        <img src="./assets/icons/trash.svg" alt="" />
+                                                        Delete
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </article>
+
+                                    <!-- Cart item 3 -->
+                                    <article class="cart-item cart-item__not-border-md">
+                                        <a href="./product-detail.html">
+                                            <img src="./assets/img/product-3.png" alt="" class="cart-item__thumb" />
+                                        </a>
+                                        <div class="cart-item__content">
+                                            <div class="cart-item__left">
+                                                <h3 class="cart-item__title">
+                                                    <a href="./product-detail.html"
+                                                        >Qualità Oro Mountain Grown - Espresso Coffee Beans</a
+                                                    >
+                                                </h3>
+
+                                                <p class="cart-item__price-wrap">
+                                                    $38.65 |
+                                                    <span class="cart-item__status">In Stock</span>
+                                                </p>
+
+                                                <div class="cart-item__ctrl">
+                                                    <div class="cart-item__input">
+                                                        LavAzza
+                                                        <img src="./assets/icons/arrow-down-2.svg" alt="" />
+                                                    </div>
+                                                    <div class="cart-item__input">
+                                                        <button class="cart-item__input-btn">
+                                                            <img class="icon-2" src="./assets/icons/minus.svg" alt="" />
+                                                        </button>
+                                                        <span>1</span>
+                                                        <button class="cart-item__input-btn">
+                                                            <img class="icon-2" src="./assets/icons/minus.svg" alt="" />
+                                                        </button>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- Right -->
+                                            <div class="cart-item__right">
+                                                <p class="cart-item__total-price">$38.65</p>
+                                                <div class="cart-item__ctrl cart-item__ctrl--right">
+                                                    <button class="cart-item__ctrl-btn">
+                                                        <img src="./assets/icons/heart-2.svg" alt="" />
+                                                        Save
+                                                    </button>
+
+                                                    <button
+                                                        class="cart-item__ctrl-btn js-toggle"
+                                                        toggle-target="#dialog"
+                                                    >
+                                                        <img src="./assets/icons/trash.svg" alt="" />
+                                                        Delete
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </article>
+                                </div>
+
+                                <div class="cart-info__bottom d-md-none">
+                                    <div class="row">
+                                        <div class="col-8 col-xxl-7">
+                                            <div class="cart-info__continue">
+                                                <a href="./index-logined.html" class="cart-info__link">
+                                                    <img
+                                                        src="./assets/icons/arrow-down-2.svg"
+                                                        alt=""
+                                                        class="cart-info__icon icon-2"
+                                                    />
+                                                    Continue Shopping
+                                                </a>
+                                            </div>
+                                        </div>
+                                        <div class="col-4 col-xxl-5 d-none">
+                                            <div class="cart-info__row cart-info__row--margin">
+                                                <span>Subtotal:</span>
+                                                <span>$191.65</span>
+                                            </div>
+                                            <div class="cart-info__row">
+                                                <span>Shipping:</span>
+                                                <span>$1.00</span>
+                                            </div>
+                                            <div class="cart-info__separate"></div>
+                                            <div class="cart-info__row">
+                                                <span class="cart-info__total">Total:</span>
+                                                <span class="cart-info__total">$201.65</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-4 col-xl-12">
+                            <div class="cart-info">
+                                <div class="cart-info__row cart-info__row--margin">
+                                    <span>Subtotal (items)</span>
+                                    <span>3</span>
+                                </div>
+                                <div class="cart-info__row cart-info__row--margin">
+                                    <span>Price (Total)</span>
+                                    <span>$191.65</span>
+                                </div>
+                                <div class="cart-info__row">
+                                    <span>Shipping</span>
+                                    <span>$10.00</span>
+                                </div>
+                                <div class="cart-info__separate"></div>
+                                <div class="cart-info__row">
+                                    <span>Estimated Total:</span>
+                                    <span>$201.65</span>
+                                </div>
+
+                                <a href="./payment.html" class="btn btn--primary btn--rounded cart-info__btn--checkout"
+                                    >Continue to checkout</a
+                                >
+                            </div>
+                            <div class="cart-info d-none">
+                                <a href="#!">
+                                    <article class="gift-item">
+                                        <div class="gift-item__icon-wrap">
+                                            <img src="./assets/icons/gift.svg" alt="" class="gift-item__icon" />
+                                        </div>
+                                        <div class="gift-item__content">
+                                            <h3 class="gift-item__title">Send this order as a gift.</h3>
+                                            <p class="gift-item__desc">
+                                                Available items will be shipped to your gift recipient.
+                                            </p>
+                                        </div>
+                                    </article>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer id="footer" class="footer"></footer>
+        <script>
+            load("#footer", "./template/footer.html");
+        </script>
+
+        <!-- Dialog: Delete address -->
+        <div id="dialog" class="dialog dialog--small hide">
+            <!-- <button class="dialog__close">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 640 640">
+                    <path
+                        d="M183.1 137.4C170.6 124.9 150.3 124.9 137.8 137.4C125.3 149.9 125.3 170.2 137.8 182.7L275.2 320L137.9 457.4C125.4 469.9 125.4 490.2 137.9 502.7C150.4 515.2 170.7 515.2 183.2 502.7L320.5 365.3L457.9 502.6C470.4 515.1 490.7 515.1 503.2 502.6C515.7 490.1 515.7 469.8 503.2 457.3L365.8 320L503.1 182.6C515.6 170.1 515.6 149.8 503.1 137.3C490.6 124.8 470.3 124.8 457.8 137.3L320.5 274.7L183.1 137.4z"
+                    />
+                </svg>
+            </button> -->
+            <div class="dialog__content">
+                <div class="dialog__text">Do ypu want remove this item from shopping cart?</div>
+                <div class="dialog__bottom">
+                    <button class="btn btn--small btn--text dialog__btn js-toggle" toggle-target="#dialog">
+                        Cancel
+                    </button>
+                    <button
+                        class="btn btn--small btn--primary dialog__btn btn--no-margin js-toggle"
+                        toggle-target="#dialog"
+                    >
+                        Delete
+                    </button>
+                </div>
+            </div>
+            <div class="dialog__overlay js-toggle" toggle-target="#dialog"></div>
+        </div>
+
+        <!-- Dialog: Add a new address -->
+        <div id="dialog-new-a-address" class="dialog hide" style="--content-width: 650px">
+            <div class="dialog__content">
+                <!-- Button-close -->
+                <button class="dialog__close js-toggle" toggle-target="#dialog-new-a-address">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 640 640">
+                        <path
+                            d="M183.1 137.4C170.6 124.9 150.3 124.9 137.8 137.4C125.3 149.9 125.3 170.2 137.8 182.7L275.2 320L137.9 457.4C125.4 469.9 125.4 490.2 137.9 502.7C150.4 515.2 170.7 515.2 183.2 502.7L320.5 365.3L457.9 502.6C470.4 515.1 490.7 515.1 503.2 502.6C515.7 490.1 515.7 469.8 503.2 457.3L365.8 320L503.1 182.6C515.6 170.1 515.6 149.8 503.1 137.3C490.6 124.8 470.3 124.8 457.8 137.3L320.5 274.7L183.1 137.4z"
+                        />
+                    </svg>
+                </button>
+                <!--  -->
+                <h2 class="dialog__heading">Add new shopping address.</h2>
+                <form action="" class="form">
+                    <div class="dialog__body">
+                        <div class="form__row">
+                            <div class="form__group">
+                                <label for="name" class="form__label form__label--small">Name</label>
+                                <div class="form__text-input form__text-input--small">
+                                    <input
+                                        type="text"
+                                        name="name"
+                                        id="name"
+                                        class="form__input"
+                                        placeholder="Name"
+                                        required
+                                        minlength="2"
+                                    />
+                                </div>
+                                <div class="form__error-wrap">
+                                    <p class="form__error-text">Name must be at least 2 characters</p>
+                                    <svg
+                                        class="form__error-icon"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                        viewBox="0 0 640 640"
+                                    >
+                                        <path
+                                            fill="red"
+                                            d="M320 496C342.1 496 360 513.9 360 536C360 558.1 342.1 576 320 576C297.9 576 280 558.1 280 536C280 513.9 297.9 496 320 496zM320 64C346.5 64 368 85.5 368 112C368 112.6 368 113.1 368 113.7L352 417.7C351.1 434.7 337 448 320 448C303 448 289 434.7 288 417.7L272 113.7C272 113.1 272 112.6 272 112C272 85.5 293.5 64 320 64z"
+                                        />
+                                    </svg>
+                                </div>
+                            </div>
+
+                            <div class="form__group">
+                                <label for="phone" class="form__label form__label--small">Phone</label>
+                                <div class="form__text-input form__text-input--small">
+                                    <input
+                                        type="tel"
+                                        name="phone"
+                                        id="phone"
+                                        class="form__input"
+                                        placeholder="Phone"
+                                        required
+                                        minlength="10"
+                                    />
+                                </div>
+                                <div class="form__error-wrap">
+                                    <p class="form__error-text">Phone must be at least 10 characters</p>
+                                    <svg
+                                        class="form__error-icon"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                        viewBox="0 0 640 640"
+                                    >
+                                        <path
+                                            fill="red"
+                                            d="M320 496C342.1 496 360 513.9 360 536C360 558.1 342.1 576 320 576C297.9 576 280 558.1 280 536C280 513.9 297.9 496 320 496zM320 64C346.5 64 368 85.5 368 112C368 112.6 368 113.1 368 113.7L352 417.7C351.1 434.7 337 448 320 448C303 448 289 434.7 288 417.7L272 113.7C272 113.1 272 112.6 272 112C272 85.5 293.5 64 320 64z"
+                                        />
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form__group">
+                            <label for="address" class="form__label form__label--small">Address</label>
+                            <div class="form__text-area">
+                                <textarea
+                                    name="address"
+                                    id="address"
+                                    class="form__text-area-input"
+                                    placeholder="Address"
+                                    required
+                                ></textarea>
+                            </div>
+                            <div class="form__error-wrap">
+                                <p class="form__error-text">Address not empty</p>
+                                <svg class="form__error-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                                    <path
+                                        fill="red"
+                                        d="M320 496C342.1 496 360 513.9 360 536C360 558.1 342.1 576 320 576C297.9 576 280 558.1 280 536C280 513.9 297.9 496 320 496zM320 64C346.5 64 368 85.5 368 112C368 112.6 368 113.1 368 113.7L352 417.7C351.1 434.7 337 448 320 448C303 448 289 434.7 288 417.7L272 113.7C272 113.1 272 112.6 272 112C272 85.5 293.5 64 320 64z"
+                                    />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="form__group">
+                            <label for="city" class="form__label form__label--small">City/District/Town</label>
+                            <div class="form__text-input form__text-input--small">
+                                <input
+                                    type="text"
+                                    name=""
+                                    id="city"
+                                    class="form__input js-toggle"
+                                    placeholder="City/District/Town"
+                                    required
+                                    autocomplete="off"
+                                    toggle-target="#form__select-dialog"
+                                />
+
+                                <!--Form__select-dialog  -->
+                                <div id="form__select-dialog" class="form__select-dialog hide">
+                                    <!-- Button Close -->
+                                    <button
+                                        class="form__close-dialog dialog__close js-toggle d-none d-sm-block"
+                                        toggle-target="#form__select-dialog"
+                                    >
+                                        <svg
+                                            xmlns="http://www.w3.org/2000/svg"
+                                            fill="currentColor"
+                                            viewBox="0 0 640 640"
+                                        >
+                                            <path
+                                                d="M183.1 137.4C170.6 124.9 150.3 124.9 137.8 137.4C125.3 149.9 125.3 170.2 137.8 182.7L275.2 320L137.9 457.4C125.4 469.9 125.4 490.2 137.9 502.7C150.4 515.2 170.7 515.2 183.2 502.7L320.5 365.3L457.9 502.6C470.4 515.1 490.7 515.1 503.2 502.6C515.7 490.1 515.7 469.8 503.2 457.3L365.8 320L503.1 182.6C515.6 170.1 515.6 149.8 503.1 137.3C490.6 124.8 470.3 124.8 457.8 137.3L320.5 274.7L183.1 137.4z"
+                                            />
+                                        </svg>
+                                    </button>
+
+                                    <h2 class="form__search-heading d-none d-sm-block">City/District/Town</h2>
+
+                                    <div class="form__search">
+                                        <input
+                                            type="text"
+                                            name=""
+                                            id=""
+                                            class="form__search-input"
+                                            placeholder="Search"
+                                            readonly
+                                        />
+                                        <img src="./assets/icons/search.svg" alt="" class="form__search-icon icon" />
+                                    </div>
+                                    <ul class="form__option-list js-form__option-list">
+                                        <li class="form__option-item">Hồ Chí Minh</li>
+                                        <li class="form__option-item">Đà Nẵng</li>
+                                        <li class="form__option-item">Hà Nội</li>
+                                        <li class="form__option-item">Quảng Trị</li>
+                                        <li class="form__option-item">Quảng Ngãi</li>
+                                        <li class="form__option-item">Hải Dương</li>
+                                        <li class="form__option-item">Thanh Hóa</li>
+                                        <li class="form__option-item">Vũng Tàu</li>
+                                        <li class="form__option-item">Bình Định</li>
+                                        <li class="form__option-item">Bình Thuận</li>
+                                        <li class="form__option-item">Huế</li>
+                                        <li class="form__option-item">Lào Cai</li>
+                                        <li class="form__option-item">Bắc Ninh</li>
+                                        <li class="form__option-item">Ninh Bình</li>
+                                        <li class="form__option-item">An Giang</li>
+                                        <li class="form__option-item">Cà Mau</li>
+                                        <li class="form__option-item">Đồng Tháp</li>
+                                        <li class="form__option-item">Tây Ninh</li>
+
+                                        <li class="form__option-item">Đà Nẵng</li>
+                                        <li class="form__option-item">Hà Nội</li>
+                                        <li class="form__option-item">Quảng Trị</li>
+                                        <li class="form__option-item">Quảng Ngãi</li>
+                                        <li class="form__option-item">Hải Dương</li>
+                                        <li class="form__option-item">Thanh Hóa</li>
+                                        <li class="form__option-item">Vũng Tàu</li>
+                                        <li class="form__option-item">Bình Định</li>
+                                        <li class="form__option-item">Bình Thuận</li>
+                                        <li class="form__option-item">Huế</li>
+                                        <li class="form__option-item">Lào Cai</li>
+                                        <li class="form__option-item">Bắc Ninh</li>
+                                        <li class="form__option-item">Ninh Bình</li>
+                                        <li class="form__option-item">An Giang</li>
+                                        <li class="form__option-item">Cà Mau</li>
+                                        <li class="form__option-item">Đồng Tháp</li>
+                                        <li class="form__option-item">Tây Ninh</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="form__error-wrap">
+                                <p class="form__error-text">Phone must be at least 10 characters</p>
+                                <svg class="form__error-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                                    <path
+                                        fill="red"
+                                        d="M320 496C342.1 496 360 513.9 360 536C360 558.1 342.1 576 320 576C297.9 576 280 558.1 280 536C280 513.9 297.9 496 320 496zM320 64C346.5 64 368 85.5 368 112C368 112.6 368 113.1 368 113.7L352 417.7C351.1 434.7 337 448 320 448C303 448 289 434.7 288 417.7L272 113.7C272 113.1 272 112.6 272 112C272 85.5 293.5 64 320 64z"
+                                    />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="form__group form__group-inline">
+                            <label class="form__checkbox">
+                                <input type="checkbox" name="" id="" class="form__checkbox-input d-none" />
+                                <span class="form__checkbox-label">Set as default address</span>
+                            </label>
+                        </div>
+                    </div>
+                </form>
+                <div class="dialog__bottom">
+                    <button
+                        class="btn btn--small btn--text dialog__btn js-toggle"
+                        toggle-target="#dialog-new-a-address"
+                    >
+                        Cancel
+                    </button>
+                    <button
+                        class="btn btn--small btn--primary dialog__btn btn--no-margin js-toggle"
+                        toggle-target="#dialog-new-a-address"
+                    >
+                        Create
+                    </button>
+                </div>
+            </div>
+            <div class="dialog__overlay"></div>
+        </div>
+
+        <!-- Dialog: Edit a new address -->
+        <div id="dialog-edit-a-address" class="dialog hide" style="--content-width: 650px">
+            <div class="dialog__content">
+                <!-- Button-close -->
+                <button class="dialog__close js-toggle" toggle-target="#dialog-edit-a-address">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 640 640">
+                        <path
+                            d="M183.1 137.4C170.6 124.9 150.3 124.9 137.8 137.4C125.3 149.9 125.3 170.2 137.8 182.7L275.2 320L137.9 457.4C125.4 469.9 125.4 490.2 137.9 502.7C150.4 515.2 170.7 515.2 183.2 502.7L320.5 365.3L457.9 502.6C470.4 515.1 490.7 515.1 503.2 502.6C515.7 490.1 515.7 469.8 503.2 457.3L365.8 320L503.1 182.6C515.6 170.1 515.6 149.8 503.1 137.3C490.6 124.8 470.3 124.8 457.8 137.3L320.5 274.7L183.1 137.4z"
+                        />
+                    </svg>
+                </button>
+                <!--  -->
+                <h2 class="dialog__heading">Edit new shipping address.</h2>
+                <div class="dialog__body">
+                    <form action="" class="form">
+                        <div class="form__row">
+                            <div class="form__group">
+                                <label for="name" class="form__label form__label--small">Name</label>
+                                <div class="form__text-input form__text-input--small">
+                                    <input
+                                        type="text"
+                                        name="name"
+                                        id="name"
+                                        class="form__input"
+                                        placeholder="Name"
+                                        required
+                                        minlength="2"
+                                        value="Nguyen Van A"
+                                    />
+                                </div>
+                                <div class="form__error-wrap">
+                                    <p class="form__error-text">Name must be at least 2 characters</p>
+                                    <svg
+                                        class="form__error-icon"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                        viewBox="0 0 640 640"
+                                    >
+                                        <path
+                                            fill="red"
+                                            d="M320 496C342.1 496 360 513.9 360 536C360 558.1 342.1 576 320 576C297.9 576 280 558.1 280 536C280 513.9 297.9 496 320 496zM320 64C346.5 64 368 85.5 368 112C368 112.6 368 113.1 368 113.7L352 417.7C351.1 434.7 337 448 320 448C303 448 289 434.7 288 417.7L272 113.7C272 113.1 272 112.6 272 112C272 85.5 293.5 64 320 64z"
+                                        />
+                                    </svg>
+                                </div>
+                            </div>
+
+                            <div class="form__group">
+                                <label for="phone" class="form__label form__label--small">Phone</label>
+                                <div class="form__text-input form__text-input--small">
+                                    <input
+                                        type="tel"
+                                        name="phone"
+                                        id="phone"
+                                        class="form__input"
+                                        placeholder="Phone"
+                                        required
+                                        minlength="11"
+                                        value="0987654321"
+                                    />
+                                </div>
+                                <div class="form__error-wrap">
+                                    <p class="form__error-text">Phone must be at least 10 characters</p>
+                                    <svg
+                                        class="form__error-icon"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                        viewBox="0 0 640 640"
+                                    >
+                                        <path
+                                            fill="red"
+                                            d="M320 496C342.1 496 360 513.9 360 536C360 558.1 342.1 576 320 576C297.9 576 280 558.1 280 536C280 513.9 297.9 496 320 496zM320 64C346.5 64 368 85.5 368 112C368 112.6 368 113.1 368 113.7L352 417.7C351.1 434.7 337 448 320 448C303 448 289 434.7 288 417.7L272 113.7C272 113.1 272 112.6 272 112C272 85.5 293.5 64 320 64z"
+                                        />
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form__group">
+                            <label for="address" class="form__label form__label--small">Address</label>
+                            <div class="form__text-area">
+                                <textarea
+                                    name="address"
+                                    id="address"
+                                    class="form__text-area-input"
+                                    placeholder="Address"
+                                    required
+                                >
+Museum of Rajas, Sylhet Sadar, Sylhet 3100.</textarea
+                                >
+                            </div>
+                            <div class="form__error-wrap">
+                                <p class="form__error-text">Address not empty</p>
+                                <svg class="form__error-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                                    <path
+                                        fill="red"
+                                        d="M320 496C342.1 496 360 513.9 360 536C360 558.1 342.1 576 320 576C297.9 576 280 558.1 280 536C280 513.9 297.9 496 320 496zM320 64C346.5 64 368 85.5 368 112C368 112.6 368 113.1 368 113.7L352 417.7C351.1 434.7 337 448 320 448C303 448 289 434.7 288 417.7L272 113.7C272 113.1 272 112.6 272 112C272 85.5 293.5 64 320 64z"
+                                    />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="form__group">
+                            <label for="city" class="form__label form__label--small">City/District/Town</label>
+                            <div class="form__text-input form__text-input--small">
+                                <input
+                                    type="text"
+                                    name=""
+                                    id="city"
+                                    class="form__input"
+                                    placeholder="City/District/Town"
+                                    required
+                                    value="Sylhet, Bangladesh."
+                                />
+                            </div>
+                            <div class="form__error-wrap">
+                                <p class="form__error-text">Phone must be at least 10 characters</p>
+                                <svg class="form__error-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                                    <path
+                                        fill="red"
+                                        d="M320 496C342.1 496 360 513.9 360 536C360 558.1 342.1 576 320 576C297.9 576 280 558.1 280 536C280 513.9 297.9 496 320 496zM320 64C346.5 64 368 85.5 368 112C368 112.6 368 113.1 368 113.7L352 417.7C351.1 434.7 337 448 320 448C303 448 289 434.7 288 417.7L272 113.7C272 113.1 272 112.6 272 112C272 85.5 293.5 64 320 64z"
+                                    />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="form__group form__group-inline">
+                            <label class="form__checkbox">
+                                <input type="checkbox" name="" id="" class="form__checkbox-input d-none" />
+                                <span class="form__checkbox-label">Set as default address</span>
+                            </label>
+                        </div>
+                    </form>
+                </div>
+                <div class="dialog__bottom">
+                    <button
+                        class="btn btn--small btn--text dialog__btn js-toggle"
+                        toggle-target="#dialog-edit-a-address"
+                    >
+                        Cancel
+                    </button>
+                    <button
+                        class="btn btn--small btn--primary dialog__btn btn--no-margin js-toggle"
+                        toggle-target="#dialog-edit-a-address"
+                    >
+                        Update
+                    </button>
+                </div>
+            </div>
+            <div class="dialog__overlay"></div>
+        </div>
+    </body>
+</html>

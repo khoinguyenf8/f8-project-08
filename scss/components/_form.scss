@@ -1,0 +1,410 @@
+@use "../abstracts";
+.form {
+    &:has(:invalid) &__sign-in {
+        pointer-events: none;
+        opacity: 0.5;
+    }
+
+    &__group {
+        margin-top: 30px;
+
+        @include abstracts.screen(md) {
+            margin-top: 20px;
+        }
+
+        &-inline {
+            display: flex;
+            align-items: center;
+        }
+    }
+
+    &__group:has(:invalid):has(&__input:not(:placeholder-shown))  {
+        .form__text-input {
+            border-color: red;
+        }
+
+        .form__error-wrap {
+            display: flex;
+        }
+    }
+
+    &__error {
+        &-wrap {
+            display: none;
+            align-items: center;
+            margin-top: 5px;
+        }
+
+        &-icon {
+            width:17px;
+        }
+
+        &-text {
+            font-size: 16px;
+            font-weight: 500;
+            color: red;
+        }
+    }
+
+    &__text-area , &__text-input {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-radius: 10px;
+        border: 1.5px solid var(--auth-border-input);
+        padding:0 12px;
+        transition: border 0.2s linear;
+
+        &--small {
+            border-radius: 8px;
+        }
+
+        &:focus-within {
+            border-color: green;
+        }
+    }
+
+    &__text-area {
+        padding:12px;
+        height:100px;
+
+        &-input {
+            width:100%;
+            resize: none;
+        }
+    }
+
+    &__text-input {
+        position: relative;
+        height:50px;
+
+        &--small {
+            height:42px;
+        }
+    }
+
+    &__text-area-input ,&__input {
+        width:100%;
+        flex:1;
+        height:100%;
+        font-size: 1.8rem;
+        font-weight: 500;
+        background: transparent;
+
+        @include abstracts.screen(md) {
+            font-size: 1.6rem;
+        }
+    
+        &::placeholder {
+            color: var(--auth-input-placeholder);
+            font-size: 1.8rem;
+            font-weight: 500;
+            line-height: 144.444%; /* 144.444% */
+        }
+    }
+
+    
+    &__row {
+        display: flex;
+        gap:30px;
+
+        @include abstracts.screen(md) {
+            gap:20px;
+        }
+
+        @include abstracts.screen(sm) {
+            flex-direction: column;
+            gap:0;
+        }
+
+        & > * {
+            flex:1;
+        }
+    }
+
+    &__input {
+        border: none;
+
+        &-icon {
+            margin-left: 12px;
+        }
+    }
+
+    &__pull-right {
+        margin-left: auto;
+    }
+
+    &__checkbox {
+        position: relative;
+        display: flex;
+        align-items: center;
+        user-select: none;
+
+        &:has(:checked) {
+            &::before {
+                background: #ffb700;
+                border-color: #ffb700;
+            }
+
+            &::after {
+                top:4px;
+                left:2px;
+                width:15px;
+                height:8px;
+                border:3px solid;
+                border-color: transparent transparent #fff #fff;
+                rotate: -45deg;
+            }
+        }
+
+        &-label {
+            color: var(--auth-checkbox-color);
+            font-size: 1.5rem;
+            font-weight: 500;
+            line-height: 146.667%; /* 146.667% */
+            margin-left: 29px;
+
+            @include abstracts.screen(md) {
+                font-size: 1.5rem;
+            }
+        }
+
+        &::before,&::after {
+            content: "";
+            position: absolute;
+            
+        }
+
+        &::before {
+            left:0;
+            width:19px;
+            height:19px;
+            border-radius: 5px;
+            border: 1.5px solid #9E9DA8;
+        }
+    }
+
+    &__label {
+        display: block;
+        color: var(--form-heading);
+        font-size: 2.2rem;
+        font-weight: 500;
+        line-height: 145.455%; /* 145.455% */
+
+        &--medium {
+            color:var(--text-color-3);
+            font-size: 1.8rem;
+            font-weight: 500;
+            line-height:144.444%; /* 144.444% */
+            margin-bottom: 20px;
+
+            @include abstracts.screen(md) {
+                font-size: 1.6rem;
+            }
+        }
+
+        &--small {
+            font-size: 1.4rem;
+            line-height: 142.857% ;
+            margin-bottom: 10px; 
+        }
+    }
+
+    &__select-wrap {
+        display: flex;
+        align-items: center;
+        height:45px;
+        border-radius: 6px;
+        border: 1px solid var(--form-border-input);
+    }
+
+    &__select {
+        height:calc(100% - 10px);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding:0 14px;
+
+        min-width: var(--width, 108px);
+
+        color: var(--form-select-color);
+        font-size: 1.4rem;
+        font-weight: 500;
+        line-height: 142.857%; /* 142.857% */
+        cursor: pointer;
+
+        @include abstracts.screen(xl) {
+            width:100%
+        }
+
+        &-arrow {
+            width:24px;
+        }
+    }
+
+    &__select + &__select {
+        border-left:1px solid var(--form-border-input);
+    }
+
+    &__tags {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap:10px 20px;
+
+        @include abstracts.screen(sm) {
+            gap:10px 9px;
+        }
+    }
+
+    &__tag {
+        color: var(--form-tag-color);
+        font-size: 1.4rem;
+        font-weight: 500;
+        line-height: 142.857%; /* 142.857% */
+
+        padding:6px 12px;
+        border-radius: 6px;
+        background: var(--form-tag-bg-color);
+        transition: color 0.2s linear;
+
+        &:hover {
+            color:var(--form-select-color);
+        }
+    }
+
+    
+    &__select-dialog {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        bottom:40px;
+        left:-1px;
+        max-height:300px;
+        background: var(--form-select-dialog-bg-color);
+        border:2px solid var(--action-avatar-shadow);
+        border-radius: 10px;
+        padding:10px 0px;
+        box-shadow: 0px 0px 25px -7px var(--form-select-dialog-shadow-color);
+        z-index: 2;
+
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity visibility;
+        transition-duration: 0.2s;
+
+        @include abstracts.screen(md) {
+            padding-top:0px;
+            max-height: 280px;;
+        }
+        @include abstracts.screen(sm) {
+            position: fixed;
+            inset:0;
+            border-radius: 0;;
+            max-height: inherit;
+            padding: 10px 0px;
+        }
+
+
+        &.show {
+            opacity: 1;
+            visibility: visible;
+        }
+    }
+
+    &__search {
+        display: flex;
+        align-items: center;
+        padding:7px;
+        border-bottom:1px solid var(--action-avatar-shadow);
+        border-radius: 8px;
+
+        @include abstracts.screen(md) {
+            padding-right:10px;
+        }
+        @include abstracts.screen(sm) {
+            flex-direction: row-reverse;
+            padding:5px 15px;
+            margin: 15px;
+            border:1px solid var(--action-avatar-shadow);
+        }
+
+        &-input {
+            font-weight: 500;
+            font-size: 1.5rem;
+            border: none;
+            background: transparent;
+
+            @include abstracts.screen(md) {
+                height:30px
+            }
+
+            @include abstracts.screen(sm) {
+                flex-grow: 1;
+                padding-right: 20px;
+                padding-left: 10px;
+            }
+
+            &::placeholder {
+               font-size:1.8rem; 
+            }
+        }
+
+        &-icon {
+            width:20px;
+            height:20px;
+            object-fit: cover;
+        }
+    }
+
+    &__option {
+        &-list {
+            display: flex;
+            flex-direction: column;
+            flex:1;
+            overflow-y: auto;
+            list-style-type: none;
+            overscroll-behavior:contain ;
+
+            @include abstracts.screen(sm) {
+                margin-top: 10px;
+            }
+        }
+
+        &-item {
+            padding:5px 10px;
+            font-size: 1.4rem;
+
+            @include abstracts.screen(md) {
+                padding:10px;
+                font-size: 1.6rem;
+            }
+            @include abstracts.screen(sm) {
+                padding:10px 15px;
+            }
+
+            &--current {
+                background: rgba($color: #ffb700, $alpha: 0.5);
+                font-weight: 500;
+            }
+
+            &:not(&--current):hover {
+                background: var(--form-option-city-hover-bg-color);
+                cursor: pointer;
+            }
+        }
+    }
+
+    &__close-dialog {
+        padding:5px;
+        top:10px !important;
+        right:7px !important;
+    }
+
+    &__search-heading {
+        font-size: 2.3rem;
+        font-weight: 600;
+        text-align: center;
+        padding: 7px 20px;
+    }
+}

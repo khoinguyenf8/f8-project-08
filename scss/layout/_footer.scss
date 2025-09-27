@@ -1,0 +1,213 @@
+@use "../abstracts";
+.footer {
+    background-color: var(--footer-bg-color);
+    padding:50px 0;
+
+    &__top {
+        padding-bottom: 50px;
+        border-bottom: 1px solid #171C28;
+    }
+
+    &__row {
+        @include abstracts.screen(lg) {
+            --grid-gutter-y:50px;
+        }
+    }
+
+    &__logo {
+        @include abstracts.screen(lg) {
+            margin-left: 0;
+        }
+    }
+
+    &__desc {
+        max-width:370px;
+        color: var(--footer-text-color);
+        font-size: 1.6rem;
+        font-weight: 400;
+        line-height: 166.667%; /* 166.667% */
+        padding:50px 0;
+
+        @include abstracts.screen(lg) {
+            padding-top: 25px;
+        }
+
+        @include abstracts.screen(md) {
+            font-size: 1.5rem;
+            padding-bottom: 30px;
+        }
+    }
+
+    &__info {
+        display: inline-block;
+        font-size: 1.6rem;
+        color: var(--footer-text-color);
+        font-weight: 400;
+        padding-bottom: 20px;
+    }
+
+    &__submit {
+        display: flex;
+        align-items: center;
+        gap:10px;
+
+        @include abstracts.screen(sm) {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+    }
+
+    &__input {
+        padding:10px 15px;
+        color: var(--footer-text-color);
+        font-size: 1.4rem;
+        font-weight: 500;
+        line-height: 20px; /* 142.857% */
+        border:1px solid var(--footer-input-border-color);
+        background: var(--footer-input-bg-color);
+        border-radius: 10px;
+
+        @include abstracts.screen(sm) {
+            width:100%;
+        }
+
+        &::placeholder {
+            color: var(--filter-placeholder-color);
+            font-size: 1.5rem;
+            font-weight: 400;
+            line-height: 22px; /* 146.667% */
+        }
+    }
+
+    &__btn {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height:44px;
+        width:70px;
+        font-size: 1.6rem;
+
+        &:hover {
+            opacity: 0.85;
+        }
+
+        @include abstracts.screen(sm) {
+            width:100%;
+        }
+    }
+
+    &__heading {
+        color: var(--footer-text-color);
+        font-size: 1.8rem;
+        font-weight: 500;
+        line-height: 32px; /* 145.455% */
+        padding-bottom: 20px;
+
+        @include abstracts.screen(lg) {
+            padding-bottom: 15px;
+        }
+    }
+
+    &__sub-list {
+        display: flex;
+        flex-direction: column;
+        row-gap: 10px;
+
+        &--last {
+            row-gap: 15px;
+        }
+    }
+
+
+    &__link {
+        display: inline;
+        color: var(--footer-link-color);
+        font-size: 1.5rem;
+        font-weight: 400;
+        line-height: 30px; /* 166.667% */
+
+        &:hover:not(.footer__not-hover) {
+            color:#0071dc;
+        }
+    }
+
+    &__title {
+        display: block;
+        font-size: 1.6rem;
+        color: var(--footer-text-color);
+        padding-bottom: 5px;
+    }
+
+    &__bottom {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 40px;
+
+        @include abstracts.screen(md) {
+            flex-direction:column-reverse;
+            align-items: center;
+            gap: 20px;
+        }
+    }
+
+    &__copyright {
+        color: var(--footer-text-color);
+        font-size: 1.6rem;
+        font-weight: 400;
+        line-height: 116.667%; /* 116.667% */
+
+        @include abstracts.screen(md) {
+            text-align: center;
+        }
+    }
+
+    &__social {
+
+        &-list {
+            display: flex;
+            column-gap: 25px;
+        }
+
+        &-item {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            width:30px;
+            height:30px;
+            flex-shrink: 0;
+            border-radius: 5px;
+
+            transition: all 0.2s linear;
+
+            &:hover {
+                transform: translateY(-5px);
+            }
+        }
+
+        &--img {
+            width:15px;
+        }
+
+        &-face {
+            background: #4863a9;
+            & > img {
+                width:10px;
+            }
+        }
+
+        &-in {
+            background-color: #2f71ab;
+            // background-color: violet;
+        }
+
+        &-twitter {
+            background: #4999e6;
+        }
+
+        &-instagram {
+            background: rgb(177, 107, 177);
+        }
+
+    }
+}

@@ -1,0 +1,12 @@
+.message {
+    width: 100%;
+    padding: 12px;
+    border-radius: 5px;
+    margin-top: 10px;
+    text-align: center;
+    
+    &--success {
+        background: rgba(69, 214, 134, 0.5);
+        border: 3px solid #345b34;
+    }
+}

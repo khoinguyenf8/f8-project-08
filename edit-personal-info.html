@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Edit personal info | Grocery Mart</title>
+        <!-- Favicon -->
+        <link rel="icon" type="image/png" href="./assets/favicon/favicon-96x96.png" sizes="96x96" />
+        <link rel="icon" type="image/svg+xml" href="./assets/favicon/favicon.svg" />
+        <link rel="shortcut icon" href="./assets/favicon/favicon.ico" />
+        <link rel="apple-touch-icon" sizes="180x180" href="./assets/favicon/apple-touch-icon.png" />
+        <link rel="manifest" href="./assets/favicon/site.webmanifest" />
+        <!-- Font -->
+        <link rel="stylesheet" href="./assets/fonts/stylesheet.css" />
+        <!-- Styles -->
+        <link rel="stylesheet" href="./assets/css/main.css" />
+        <!-- Js -->
+        <script src="./assets/js/scripts.js"></script>
+    </head>
+    <body>
+        <!-- Header -->
+        <header id="header" class="header"></header>
+        <script>
+            load("#header", "./template/header-logined.html");
+        </script>
+
+        <!-- Main -->
+        <main class="profile">
+            <div class="container">
+                <!-- Search-md -->
+                <div class="profile-container">
+                    <div class="search-bar d-none d-md-flex">
+                        <input type="text" name="" id="" class="search-bar__input" placeholder="Search for item" />
+                        <button class="search-bar__submit">
+                            <img src="./assets/icons/search.svg" alt="" class="search-bar__icon icon" />
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Profile -->
+                <div class="profile-container">
+                    <div class="row row-cols-md-1 gy-md-3">
+                        <!-- Left -->
+                        <div class="col-4 d-lg-none">
+                            <!-- User -->
+                            <aside class="profile__sidebar">
+                                <div class="profile-user">
+                                    <img src="./assets/img/avatar.jpg" alt="" class="profile-user__avatar" />
+                                    <h1 class="profile-user__name">Imran Khan</h1>
+                                    <p class="profile-user__desc">Registered: 17th May 2022</p>
+                                </div>
+
+                                <!-- Menu-1 -->
+                                <div class="profile-menu">
+                                    <h3 class="profile-menu__title">Manage Account</h3>
+                                    <ul class="profile-menu__list">
+                                        <li class="profile-menu__item">
+                                            <a href="#!" class="profile-menu__link">
+                                                <span class="profile-menu__icon">
+                                                    <img src="./assets/icons/user-icon.svg" alt="" class="icon-2" />
+                                                </span>
+                                                Personal info
+                                            </a>
+                                        </li>
+
+                                        <li class="profile-menu__item">
+                                            <a href="#!" class="profile-menu__link">
+                                                <span class="profile-menu__icon">
+                                                    <img src="./assets/icons/address-icon.svg" alt="" class="icon-2" />
+                                                </span>
+                                                Addresses
+                                            </a>
+                                        </li>
+
+                                        <li class="profile-menu__item">
+                                            <a href="#!" class="profile-menu__link">
+                                                <span class="profile-menu__icon">
+                                                    <img
+                                                        src="./assets/icons/communications.svg"
+                                                        alt=""
+                                                        class="icon-2"
+                                                    />
+                                                </span>
+                                                Communications & privacy
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <!-- Menu-2 -->
+                                <div class="profile-menu">
+                                    <h3 class="profile-menu__title">My items</h3>
+                                    <ul class="profile-menu__list">
+                                        <li class="profile-menu__item">
+                                            <a href="#!" class="profile-menu__link">
+                                                <span class="profile-menu__icon">
+                                                    <img src="./assets/icons/reorder.svg" alt="" class="icon-2" />
+                                                </span>
+                                                Reorder
+                                            </a>
+                                        </li>
+
+                                        <li class="profile-menu__item">
+                                            <a href="#!" class="profile-menu__link">
+                                                <span class="profile-menu__icon">
+                                                    <img src="./assets/icons/heart-2.svg" alt="" class="icon-2" />
+                                                </span>
+                                                Lists
+                                            </a>
+                                        </li>
+
+                                        <li class="profile-menu__item">
+                                            <a href="#!" class="profile-menu__link">
+                                                <span class="profile-menu__icon">
+                                                    <img src="./assets/icons/gift-box.svg" alt="" class="icon-2" />
+                                                </span>
+                                                Registries
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <!-- Menu-3 -->
+                                <div class="profile-menu">
+                                    <h3 class="profile-menu__title">Subscriptions & plans</h3>
+                                    <ul class="profile-menu__list">
+                                        <li class="profile-menu__item">
+                                            <a href="#!" class="profile-menu__link">
+                                                <span class="profile-menu__icon">
+                                                    <img src="./assets/icons/protect-icon.svg" alt="" class="icon-2" />
+                                                </span>
+                                                Protection plans
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <!-- Menu-4 -->
+                                <div class="profile-menu">
+                                    <h3 class="profile-menu__title">Customer Service</h3>
+                                    <ul class="profile-menu__list">
+                                        <li class="profile-menu__item">
+                                            <a href="#!" class="profile-menu__link">
+                                                <span class="profile-menu__icon">
+                                                    <img src="./assets/icons/info-square.svg" alt="" class="icon-2" />
+                                                </span>
+                                                Help
+                                            </a>
+                                        </li>
+
+                                        <li class="profile-menu__item">
+                                            <a href="#!" class="profile-menu__link">
+                                                <span class="profile-menu__icon">
+                                                    <img
+                                                        src="./assets/icons/dangerous-circle.svg"
+                                                        alt=""
+                                                        class="icon-2"
+                                                    />
+                                                </span>
+                                                Terms of Use
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </aside>
+                        </div>
+
+                        <!--Right  -->
+                        <div class="col-8 col-lg-12">
+                            <div class="cart-info">
+                                <div class="row gy-3">
+                                    <div class="col-12">
+                                        <a
+                                            href="./profile.html"
+                                            class="cart-info__heading payment-card__heading form-card__heading"
+                                        >
+                                            <img
+                                                src="./assets/icons/arrow-down-2.svg"
+                                                alt=""
+                                                class="icon-2 form-card__icon"
+                                            />
+                                            Personal info
+                                        </a>
+
+                                        <form action="" class="form form-card">
+                                            <!-- Row-1 -->
+                                            <div class="form__row">
+                                                <div class="form__group form-card__group">
+                                                    <label for="Full_Name" class="form__label form-card__label"
+                                                        >Full Name</label
+                                                    >
+                                                    <div class="form__text-input">
+                                                        <input
+                                                            type="text"
+                                                            name="Full_Name"
+                                                            id="Full_Name"
+                                                            class="form__input"
+                                                            placeholder="Imran Khan"
+                                                            required
+                                                            autofocus
+                                                        />
+                                                    </div>
+                                                </div>
+
+                                                <div class="form__group form-card__group">
+                                                    <label for="Email_address" class="form__label form-card__label"
+                                                        >Email address</label
+                                                    >
+                                                    <div class="form__text-input">
+                                                        <input
+                                                            type="Email"
+                                                            name="Email_address"
+                                                            id="Email_address"
+                                                            class="form__input"
+                                                            placeholder="admin@uihut.com"
+                                                            required
+                                                        />
+                                                    </div>
+
+                                                    <div class="form__error-wrap">
+                                                        <p class="form__error-text">
+                                                            Email is in incorrect format: @gmail...
+                                                        </p>
+                                                        <svg
+                                                            class="form__error-icon"
+                                                            xmlns="http://www.w3.org/2000/svg"
+                                                            viewBox="0 0 640 640"
+                                                        >
+                                                            <path
+                                                                fill="red"
+                                                                d="M320 496C342.1 496 360 513.9 360 536C360 558.1 342.1 576 320 576C297.9 576 280 558.1 280 536C280 513.9 297.9 496 320 496zM320 64C346.5 64 368 85.5 368 112C368 112.6 368 113.1 368 113.7L352 417.7C351.1 434.7 337 448 320 448C303 448 289 434.7 288 417.7L272 113.7C272 113.1 272 112.6 272 112C272 85.5 293.5 64 320 64z"
+                                                            />
+                                                        </svg>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- Row-2 -->
+                                            <div class="form__row">
+                                                <div class="form__group form-card__group">
+                                                    <label for="tel-phone" class="form__label form-card__label"
+                                                        >Phone number</label
+                                                    >
+                                                    <div class="form__text-input">
+                                                        <input
+                                                            type="tel"
+                                                            name="tel-phone"
+                                                            id="tel-phone"
+                                                            class="form__input"
+                                                            placeholder="+008 01234 56789"
+                                                            required
+                                                            minlength="10"
+                                                        />
+                                                    </div>
+
+                                                    <div class="form__error-wrap">
+                                                        <p class="form__error-text">Phone number at least 10 digits</p>
+                                                        <svg
+                                                            class="form__error-icon"
+                                                            xmlns="http://www.w3.org/2000/svg"
+                                                            viewBox="0 0 640 640"
+                                                        >
+                                                            <path
+                                                                fill="red"
+                                                                d="M320 496C342.1 496 360 513.9 360 536C360 558.1 342.1 576 320 576C297.9 576 280 558.1 280 536C280 513.9 297.9 496 320 496zM320 64C346.5 64 368 85.5 368 112C368 112.6 368 113.1 368 113.7L352 417.7C351.1 434.7 337 448 320 448C303 448 289 434.7 288 417.7L272 113.7C272 113.1 272 112.6 272 112C272 85.5 293.5 64 320 64z"
+                                                            />
+                                                        </svg>
+                                                    </div>
+                                                </div>
+
+                                                <div class="form__group form-card__group">
+                                                    <label for="password" class="form__label form-card__label"
+                                                        >Password</label
+                                                    >
+                                                    <div class="form__text-input">
+                                                        <input
+                                                            type="password"
+                                                            name="password"
+                                                            id="password"
+                                                            class="form__input"
+                                                            placeholder="•••••••••"
+                                                            required
+                                                        />
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="form-card__bottom">
+                                                <div class="form-card__row">
+                                                    <button class="btn btn--text">Cancel</button>
+                                                    <button class="btn btn--primary btn--rounded form-card__btn">
+                                                        Save Edit
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer id="footer" class="footer"></footer>
+        <script>
+            load("#footer", "./template/footer.html");
+        </script>
+
+        <!-- Dialog/Modal -->
+        <div id="dialog" class="dialog hide">
+            <div class="dialog__content">
+                <div class="dialog__text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt, minus.</div>
+                <div class="dialog__bottom">
+                    <button class="btn btn--small btn--text dialog__btn js-toggle" toggle-target="#dialog">
+                        Cancel
+                    </button>
+                    <button
+                        class="btn btn--small btn--primary dialog__btn btn--no-margin js-toggle"
+                        toggle-target="#dialog"
+                    >
+                        Confirm
+                    </button>
+                </div>
+            </div>
+            <div class="dialog__overlay js-toggle" toggle-target="#dialog"></div>
+        </div>
+    </body>
+</html>

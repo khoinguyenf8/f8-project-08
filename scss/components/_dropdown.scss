@@ -1,0 +1,206 @@
+@use "../abstracts";
+
+.dropdown {
+    position: absolute;
+    left:0;
+    padding-top:54px;
+    display:none;
+    width: min(1240px ,100%);
+    transition: all 0.3s linear;
+
+    @include abstracts.screen(lg) {
+        position:initial;
+        padding-top:0;
+    }
+    
+    &__inner {
+        position: relative;
+        padding:30px;
+        border-radius: 20px;
+        background: var(--dropdown-bg-color);
+        box-shadow: 0 40px 90px 20px var(--dropdown-shadow-color);
+
+        &::before {
+            content: url("../icons/dropdown-arrow.svg");
+            position: absolute;
+            left:var(--arrow-left-pos);
+            transform: translateX(-50%);
+            top:-15px;
+
+            filter:var(--dropdown-arrow-color);
+
+            @include abstracts.screen(lg) {
+                display:none;
+            }
+        }
+
+        @include abstracts.screen(lg) {
+            border-radius: 0;
+            background: transparent;
+            box-shadow: none;
+
+            padding:0 40px;
+        }
+
+        @include abstracts.screen(sm) {
+            padding:0 20px;
+        }
+    }
+}
+
+.top-menu {
+    position: relative;
+
+    &__main {
+        width:292px;
+        height:calc(min(582px,100vh - 158px) - 59px);
+        border-right: 1px solid var(--top-menu-main-border-right-color);
+        overflow-y: auto;
+
+        @include abstracts.screen(lg) {
+            height:auto;
+            width:100%;
+            border-right: none;
+        }
+    }
+}
+
+.menu-column {
+    display: flex;
+    gap:14px;
+
+    @include abstracts.screen(xl) {
+        margin-top: 7px;
+    }
+
+    &__icon {
+
+        position: relative;
+        width:36px;
+        height:36px;
+        // flex-shrink: 0; ko bi ep meo
+        flex-shrink: 0;
+
+        @include abstracts.screen(xl) {
+            display:none;
+        }
+
+        @include abstracts.screen(lg) {
+            display:block;
+        }
+
+        &-1 {
+            width:30px;
+            height:30px;
+            object-fit: contain;
+        }
+        &-2 {
+            position: absolute;
+            bottom:0;
+            right:0;
+            width:24px;
+            height:24px;
+            object-fit: contain;
+
+            filter:var(--menu-column-icon-color);
+        }
+    }
+
+    &__content {
+        flex:1;
+    }
+
+    &__heading {
+        color: var(--text-menu-color);
+        font-size: 1.6rem;
+        font-weight: 500;
+        line-height: 150%; /* 150% */
+        margin-top: 6px;
+        white-space:nowrap;
+
+       @include abstracts.screen(lg) {
+            margin-bottom:19px;
+        }
+    }
+
+    &__list {
+        margin-top: 19px;
+
+        @include abstracts.screen(lg) {
+            margin-top: 0;
+        }
+    }
+
+    &__list > &__item:last-child > &__link {
+        padding-bottom: 4px;
+    }
+
+    &__item {
+        &--active .sub-menu {
+            display:grid;
+        }
+    }
+
+    &__item--active > &__link,
+    &__item:hover > &__link {
+        color:#0071DC;
+        font-weight: 500;
+    }
+
+
+    &__link {
+        display:block;
+        color: var(--text-menu-color);
+        font-size: 1.4rem;
+        font-weight: 400;
+        line-height: 142.857%; /* 142.857% */
+        padding:7px 0;
+        
+        @include abstracts.screen(lg) {
+            // margin-bottom: 7px;
+        }
+
+        &--headphones {
+            padding-bottom:0;
+        }
+
+        
+    }
+
+    & + .menu-column {
+        margin-top: 23px;
+    }
+}
+
+.sub-menu {
+    position: absolute;
+    inset: 0 0 -4px 292px;
+
+    display:none;
+    grid-template-columns: repeat(3,1fr);
+    gap:30px;
+    padding-left:30px;
+    overflow-y: auto;
+
+    @include abstracts.screen(lg) {
+        grid-template-columns: 1fr;
+        position: initial;
+        padding-left:0;
+    }
+
+    &--not-main {
+        display:grid;
+        position: initial;
+        inset: initial;
+        grid-template-columns: repeat(4,1fr);
+        height:calc(min(582px,100vh - 158px) - 60px);
+        padding-left:0;
+
+        @include abstracts.screen(lg) {
+            grid-template-columns: 1fr;
+            height:auto;
+        }
+    }
+
+}
+

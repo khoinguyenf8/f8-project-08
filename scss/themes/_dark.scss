@@ -1,0 +1,251 @@
+@use "../abstracts";
+
+html.dark {
+    // Input-webkit
+    --input-fill-color:#292E39;
+    // Logo
+    --logo-color:#fff;
+    // 
+    --text-color:#fff;
+
+    --text-color-2:#eee;
+
+    --text-color-3:#B9BABE;
+
+    .payment-item__cost {
+        --text-color-3:fff;
+    }
+
+    --bg-color:#292E39;
+
+    --bg-color-2:#292E39;
+
+    --bg-color-3:#171C28;
+
+    --body-bg-color:#292E39;
+
+    --icon-color: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(0%) hue-rotate(286deg) brightness(103%) contrast(103%);
+
+    --icon-color-2: brightness(0) saturate(100%) invert(83%) sepia(0%) saturate(2750%) hue-rotate(193deg) brightness(92%) contrast(86%);
+
+    --header--bg-color:#171C28;
+
+    --header-bg-color-mobile:#171C28;
+
+    --header-shadow-color:rgba(0, 0, 0, 0.20);
+
+    --action-group-bg-color:#292E39;
+
+    --action-box-shadow:rgba(0, 0, 0, 0.20);
+
+    --action-separate:#EDEDF6;
+    // Dropdown
+    --dropdown-bg-color:#414652;
+
+    --dropdown-shadow-color:rgba(23, 28, 40, 0.40);
+
+    --dropdown-arrow-color:brightness(0) saturate(100%) invert(25%) sepia(7%) saturate(1116%) hue-rotate(185deg) brightness(99%) contrast(91%);
+
+    --top-menu-main-border-right-color:#171C28;
+
+    --text-menu-color:#B9BABE;
+
+    --menu-column-icon-color: brightness(0) saturate(100%) invert(88%) sepia(5%) saturate(76%) hue-rotate(205deg) brightness(111%) contrast(97%);
+
+    --text-color-nav-btn-title-quantity:#B9BABE;
+
+    --cart-preview-shadow-color:rgba(23, 28, 40, 0.40);
+
+    --cart-preview-color:#B9BABE;
+
+    --action-border-top-color:#171C28;
+
+    // Sidebar Tabet/Mobile
+    --sidebar-bg-color:#292E39;
+
+    --text-color-sidebar:#B9BABE;
+
+    --shadow-sidebar:rgba(23, 28, 40, 0.40);
+
+    --icon-color-sidebar: brightness(0) saturate(100%) invert(95%) sepia(4%) saturate(184%) hue-rotate(191deg) brightness(80%) contrast(88%);
+
+    // Browse
+    --browse-text-color:#fff;
+
+    --browse-bg-color:#171C28;
+
+    --browse-cate-thumb-bg-color:#292E39;
+
+    --browse-title-desc-color:#fff;
+
+    --browse-cate-bg-color:#171C28;
+
+    // Buttons
+    --filter-btn-color:#fff;
+
+    --filter-btn-bg-color:#171C28;
+
+    --like-btn-bg-color:#292E39;
+
+    --btn--text:#fff;
+
+    // Product-card
+    --product-card-bg-color:#171C28;
+
+    --product-card-shadow-color:rgba(0, 0, 0, 0.20);
+
+    --product-card-title-color:#fff;
+
+    --product-card-brand-color:#9E9DA8;
+
+    // Like-btn 
+    --like-btn-shadow-color:rgba(0, 0, 0, 0.20);
+
+    // Filter
+    --filter-bg-color:#292E39;
+
+    --filter-shadow:rgba(0, 0, 0, 0.40);
+
+    --form-heading:#FFF;
+
+    --filter-form-text-input:#FFF;
+
+    --filter-form-input-bg-color:#9E9DA8;
+
+    --form-border-input:#D2D1D6;
+
+    --filter-separate:#eee;
+
+    --form-select-color:#fff;
+
+    --form-tag-bg-color:#171C28;
+
+    --form-tag-color:#9E9DA8;
+
+    --filter-placeholder-color:#9E9DA8;
+
+    --filter-arrow-up: brightness(0) saturate(100%) invert(11%) sepia(66%) saturate(245%) hue-rotate(183deg) brightness(97%) contrast(86%);
+
+    --filter-footer-bg-color:#292E39;
+
+    --form-select-dialog-bg-color:#2f3441;
+
+    --form-select-dialog-shadow-color:rgba(0, 0, 0, 0.40);
+
+    --form-option-city-hover-bg-color:#171C28;
+
+    // Footer
+    --footer-bg-color:#171C28;
+
+    --footer-text-color:#fff;
+
+    --footer-link-color:#b4bacc;
+
+    --footer-input-bg-color:transparent;
+
+    --footer-input-border-color:#B9BABE;
+
+    // Auth
+
+    --auth-intro-text-color:#B9BABE;
+
+    --auth-bg-color:#292E39;
+
+    --auth-desc-color:#9E9DA8;
+
+    --auth-border-input:#B9BABE;
+
+    --auth-input-placeholder:#B9BABE;
+
+    --auth-checkbox-color:#B9BABE;
+
+    --auth-sign-in-email-color:#B9BABE;
+
+    --auth-icon-color: brightness(0) saturate(100%) invert(79%) sepia(5%) saturate(143%) hue-rotate(191deg) brightness(96%) contrast(89%);
+
+     --auth-intro-bg:#171C28;
+
+     // Product
+    --product-bg-color:#292E39;
+
+    --product-info-bg-color:#171C28;
+
+    --product-card-border-color: #B9BABE;
+
+    --product-price-color:#eee;
+
+    --product-tax-bg-color:linear-gradient(0deg, rgba(255, 255, 255, 0.80) 0%, rgba(255, 255, 255, 0.80) 100%), #67B044;
+
+    --product-tag-bg-color:#292E39;
+
+    --product-container-md-bg-color:#171C28;
+
+    --product-container-md-shadow-color:rgba(23, 28, 40, 0.20);
+
+    --product-info-md-bg-color:#171C28;
+
+    --product-md-bg-color:#292E39;
+
+    // Breadcrumbs
+    --breadcrumbs-bg-color:#171C28;
+
+    --breadcrumbs-shadow-color:rgba(23, 28, 40, 0.20);
+
+    --breadcrumbs-color:#9E9DA8;
+
+    // Search-bar
+    --search-bar-place-holder:#B9BABE;
+
+    // Review-card
+    --review-card-bg-color:#171C28;
+
+    --review-card-hover-bg-color:#090f1c;
+
+    // Checkout
+    --cart-info-shadow:rgba(23, 28, 40, 0.20);
+
+    --cart-item-input-border:#292E39;
+    @include abstracts.screen(md) {
+        --cart-item-input-border:#D2D1D6;
+    }
+
+    --cart-item-separate:#292E39;
+
+    --cart-info-separate:#292E39;
+
+    // Gift-item
+    --gift-item-bg-color:#292E39;
+
+    --gift-icon-wrap:rgba(23, 28, 40, 0.20);
+
+    // Dialog
+    --dialog-bg-color:#2f3441;
+
+    --dialog-shadow-color:rgba(23, 28, 40, 0.4);
+
+    // Payment
+    --payment-bg-color:#292E39;
+
+    --payment-desc-color: #9E9DA8;
+
+    --payment-desc-color-2: #9E9DA8;
+
+    // Profile
+    --profile-shadow-color:rgba(23, 28, 40, 0.20);
+
+    --profile-user-border:rgba(255, 255, 255, 0.20);
+
+    --profile-user-shadow-color:rgba(0, 0, 0, 0.08);
+
+    // Profile
+    --new-card-text-color:#B9BABE;
+
+    --new-card-border-color:#B9BABE;
+
+    --account-info-bg-color:#292E39;
+
+    --favourite-item-separate-color:#292E39;
+
+    --favourite-item-bg-color:#171C28;
+
+}
